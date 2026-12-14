@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use | PaperPaws</title>
+<meta name="description" content="The terms for using the PaperPaws website and ordering a kit.">
+<meta name="theme-color" content="#25B6B2">
+<link rel="preload" href="/fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Baloo 2";font-weight:600;font-display:swap;src:url(/fonts/baloo-2-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(/fonts/baloo-2-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:400;font-display:swap;src:url(/fonts/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:600;font-display:swap;src:url(/fonts/figtree-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:700;font-display:swap;src:url(/fonts/figtree-latin-700-normal.woff2) format("woff2")}
+
+:root{
+  --ink:#222222;
+  --navy:#1F3A5F;
+  --navy-deep:#16293F;
+  --teal:#25B6B2;
+  --teal-light:#47C1C2;
+  --teal-text:#17706F;
+  --paper:#F7F5EE;
+  --paper-deep:#E4F4F3;
+  --white:#FFFFFF;
+  --display:"Baloo 2","Trebuchet MS",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1120px;
+  --gutter:clamp(20px,5vw,48px);
+  --radius:16px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0;color:var(--ink);text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:6px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
+
+.eyebrow{font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-text)}
+
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:6px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;transition:background .18s,color .18s,border-color .18s,transform .18s}
+.btn-solid{background:var(--navy);color:#fff}
+.btn-solid:hover{background:var(--navy-deep)}
+.btn-line{border-color:var(--teal);color:var(--navy);background:transparent}
+.btn-line:hover{background:var(--teal);color:var(--navy-deep)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-light:hover{background:var(--paper)}
+.btn .arr{transition:transform .18s}
+.btn:hover .arr{transform:translateX(3px)}
+
+.site-head{background:var(--paper);position:relative;z-index:20}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:84px}
+.brand img{height:60px;width:auto}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a.link{text-decoration:none;font-weight:600;font-size:.98rem;padding:8px 0;border-bottom:2px solid transparent}
+.nav a.link:hover{border-color:var(--teal)}
+.menu-btn{display:none;min-height:44px;min-width:44px;border:2px solid var(--navy);border-radius:6px;background:transparent;color:var(--navy);font:700 .95rem var(--body);padding:0 14px;cursor:pointer}
+
+.hero{text-align:center;padding:clamp(40px,7vw,84px) 0 clamp(70px,9vw,120px)}
+.hero h1{font-weight:800;font-size:clamp(2.7rem,7vw,5.2rem);letter-spacing:-.015em;margin:18px auto 22px;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero p.lede{text-wrap:balance;max-width:46ch;margin:0 auto;font-size:clamp(1.05rem,2vw,1.25rem);color:#3b3b3b}
+.hero .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:34px}
+
+/* Tour band: brighter, logo teal */
+.tour{position:relative;background:var(--teal);color:var(--ink);padding:clamp(40px,6vw,72px) 0 clamp(70px,9vw,110px)}
+.tour .wave{position:absolute;left:0;right:0;top:0;transform:translateY(-98%);line-height:0}
+.tour .wave svg{width:100%;height:clamp(50px,8vw,110px)}
+.tour-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center}
+.tour h2{color:#fff;font-weight:800;font-size:clamp(2rem,4.4vw,3.2rem);margin:12px 0 16px}
+.tour .eyebrow{color:var(--navy)}
+.tour p{color:#fff;max-width:40ch}
+.tour .fine{margin-top:18px;font-size:.95rem;color:#12384A}
+
+.passport{background:#fff;color:var(--ink);border-radius:20px;padding:clamp(16px,2.6vw,28px);transform:rotate(-1.4deg);box-shadow:0 2px 0 rgba(0,0,0,.12),0 26px 50px -18px rgba(5,40,50,.55)}
+.passport-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 4px 14px;border-bottom:2px dashed #BFE6E5;margin-bottom:16px}
+.passport-top b{font-family:var(--display);font-weight:800;font-size:1.25rem;color:var(--navy)}
+.passport-top span{font-size:.85rem;font-weight:600;color:var(--teal-text)}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,1.4vw,14px)}
+.stamp{position:relative;aspect-ratio:1;background:#F1FAF9;border-radius:10px;display:grid;place-items:center}
+.stamp::before{content:"";position:absolute;inset:5px;border:2px dashed #A9DEDC;border-radius:7px}
+.stamp .n{position:absolute;top:8px;left:11px;font-family:var(--display);font-weight:800;font-size:clamp(.8rem,1.5vw,1.05rem);color:var(--navy)}
+.stamp .q{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,3.4vw,2.6rem);color:var(--navy);opacity:.22;margin-top:6px}
+.stamp .paw{width:54%;color:var(--teal);margin-top:8px;transform:rotate(var(--tilt,-8deg));opacity:0;animation:thud .5s cubic-bezier(.2,1.4,.4,1) forwards;animation-delay:var(--d,.4s)}
+.stamp.done{background:#DDF4F3}
+@keyframes thud{from{opacity:0;transform:scale(1.6) rotate(var(--tilt,-8deg))}to{opacity:1;transform:scale(1) rotate(var(--tilt,-8deg))}}
+
+section.block{padding:clamp(56px,8vw,104px) 0}
+.sec-head{max-width:640px;margin-bottom:clamp(30px,5vw,52px)}
+.sec-head h2{font-weight:800;font-size:clamp(2rem,4.6vw,3.3rem);margin:12px 0 14px}
+.sec-head p{color:#444}
+.sec-head p.eyebrow,.order p.eyebrow{color:var(--teal-text)}
+
+/* How it works: plain ruled rows, no cards, no number circles */
+.how{background:var(--white)}
+.how-list{border-top:3px solid var(--ink)}
+.how-row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,4vw,56px);align-items:baseline;padding:clamp(20px,3vw,32px) 0;border-bottom:1px solid #CFCFCF}
+.how-row h3{font-weight:800;font-size:clamp(1.9rem,3.8vw,2.8rem)}
+.how-row h3 span{color:var(--teal);margin-right:.35em}
+.how-row p{color:#3d3d3d;max-width:46ch;font-size:1.1rem}
+
+.inside-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,64px);align-items:start}
+.items{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.items li{display:grid;grid-template-columns:78px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid #C9C9C9;align-items:baseline}
+.items .big{font-family:var(--display);font-weight:800;font-size:2.3rem;line-height:1;color:var(--teal-text)}
+.items b{display:block;font-size:1.1rem}
+.items span{color:#4a4a4a}
+.price{background:var(--teal);color:var(--ink);border-radius:var(--radius);padding:clamp(26px,4vw,40px);position:sticky;top:24px}
+.price .eyebrow{color:var(--navy)}
+.price .amt{font-family:var(--display);font-weight:800;font-size:clamp(4rem,9vw,6rem);line-height:1;margin:10px 0 4px}
+.price .amt small{font-size:.32em;font-weight:600;color:var(--navy);margin-left:6px}
+.price p{color:#10263D;margin:12px 0 24px}
+
+.cause{padding:0 0 clamp(56px,8vw,104px)}
+.cause-card{background:var(--navy);color:#fff;border-radius:24px;padding:clamp(30px,6vw,64px);display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,64px);align-items:center;position:relative;overflow:hidden}
+.cause-card .pct{font-family:var(--display);font-weight:800;font-size:clamp(5.5rem,16vw,11rem);line-height:.8;color:var(--teal-light);letter-spacing:-.03em}
+.cause-card h2{font-weight:800;font-size:clamp(1.7rem,3.6vw,2.5rem);color:#fff;margin:8px 0 12px}
+.cause-card .eyebrow{color:var(--teal-light)}
+.cause-card p{max-width:50ch;font-size:1.08rem;color:#D8E4EE}
+
+.about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about h2{font-weight:800;font-size:clamp(2rem,4.4vw,3.1rem);margin-top:12px}
+.about p+p{margin-top:14px}
+.about .tag{display:inline-block;margin-top:22px;border:2px solid var(--navy);border-radius:999px;padding:6px 16px;font-weight:700;font-size:.9rem;color:var(--navy)}
+
+.faq-list{max-width:760px;border-top:2px solid var(--ink)}
+.faq-list details{border-bottom:1px solid #C9C9C9}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-family:var(--display);font-weight:800;font-size:1.3rem;min-height:48px}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:2px solid var(--teal);font-family:var(--body);font-weight:700;font-size:1.3rem;line-height:1;transition:transform .2s,background .2s}
+.faq-list details[open] summary::after{transform:rotate(45deg);background:var(--teal)}
+.faq-list details p{padding:0 54px 24px 0;color:#444;max-width:62ch}
+
+.order{background:var(--paper-deep);text-align:center}
+.order h2{font-weight:800;font-size:clamp(2.2rem,5.4vw,4rem);max-width:14ch;margin:12px auto 16px}
+.order p{max-width:44ch;margin:0 auto;color:#3d3d3d}
+.order .actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:30px}
+
+.site-foot{background:var(--navy-deep);color:#C4D3E0;padding:clamp(44px,6vw,72px) 0 28px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.16)}
+.foot-brand .chip{display:inline-block;background:#fff;border-radius:12px;padding:10px 16px}
+.foot-brand .chip img{height:44px;width:auto}
+.foot-brand p{margin-top:16px;max-width:36ch;color:#C4D3E0}
+.foot-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 30px;align-content:start;list-style:none;margin:0;padding:0}
+.foot-links a{display:inline-block;padding:6px 0;text-decoration:none;color:#fff;font-weight:600}
+.foot-links a:hover{text-decoration:underline;text-decoration-color:var(--teal);text-underline-offset:5px}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-top:24px;font-size:.92rem}
+
+.js .rise{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rise.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .tour-grid,.inside-grid,.about-grid,.foot-grid,.how-row{grid-template-columns:1fr}
+  .how-row{gap:6px}
+  .price{position:static}
+  .cause-card{grid-template-columns:1fr}
+  .passport{transform:rotate(-.8deg)}
+}
+@media (max-width:760px){
+  .menu-btn{display:inline-block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);flex-direction:column;align-items:stretch;gap:0;padding:8px var(--gutter) 22px;border-bottom:2px solid var(--paper-deep)}
+  .nav.open{display:flex}
+  .nav a.link{padding:14px 0;border-bottom:1px solid var(--paper-deep)}
+  .nav .btn{margin-top:16px;justify-content:center}
+}
+@media (max-width:520px){
+  .brand img{height:50px}
+  .stamps{gap:6px}
+  .stamp::before{inset:3px}
+  .stamp .n{top:5px;left:7px}
+  .items li{grid-template-columns:62px 1fr}
+  .foot-links{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rise{opacity:1;transform:none;transition:none}
+  .stamp .paw{animation:none;opacity:1}
+}
+
+.legal{padding:clamp(36px,6vw,72px) 0 clamp(56px,8vw,104px)}
+.legal .wrap{max-width:780px}
+.legal h1{font-weight:800;font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:-.015em;margin-bottom:10px}
+.legal .upd{color:#4a4a4a;margin-bottom:28px}
+.legal h2{font-weight:800;font-size:clamp(1.4rem,3vw,1.8rem);margin:36px 0 10px}
+.legal p+p,.legal ul{margin-top:12px}
+.legal ul{padding-left:1.2em}
+.legal li{margin-top:6px}
+.legal .summary{background:var(--teal);color:var(--ink);border-radius:16px;padding:20px 24px;margin:0 0 8px}
+.legal .summary p{color:var(--ink);font-weight:600}
+.legal a{color:var(--navy);text-underline-offset:3px}
+.head-row .btn{white-space:nowrap;padding:0 16px;min-height:44px}
+@media (max-width:520px){.brand img{height:50px}.head-row .btn{font-size:.92rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="/" aria-label="PaperPaws home"><img src="/assets/logo.png" alt="PaperPaws. A voice for endangered wildlife." width="900" height="316"></a>
+    <a class="btn btn-line" href="/">Back to PaperPaws</a>
+  </div>
+</header>
+<main id="main" class="legal">
+  <div class="wrap">
+    <h1>Terms of Use</h1>
+    <p class="upd">Last updated: December 5, 2026</p>
+    <div class="summary"><p>The short version: use the site kindly, don't copy our work, and know that kits are ordered through Instagram. We're students, so we've kept this simple.</p></div>
+
+    <h2>About PaperPaws</h2>
+    <p>PaperPaws is a student company in London, Ontario, Canada, run through the JA Company Program. By using this website you agree to these terms. If you don't agree, please don't use the site.</p>
+
+    <h2>Using this website</h2>
+    <p>This website is for learning about our origami kit and for exploring the daily animal pages that come with it. Please use it for personal, non-commercial purposes only, and don't try to break or misuse it.</p>
+
+    <h2>Ordering a kit</h2>
+    <ul>
+      <li>A PaperPaws kit costs $10 CAD.</li>
+      <li>Orders are placed by messaging us on <a href="https://www.instagram.com/paperpaws.ja/" rel="noopener">@paperpaws.ja on Instagram</a>. There is no checkout on this website.</li>
+      <li>The kit comes with 30 sheets of origami paper, a quick start guide with a passport, stickers, and printed folding instructions.</li>
+      <li>If something is missing or damaged, message us and we'll do our best to fix it.</li>
+    </ul>
+
+    <h2>Younger folders</h2>
+    <p>Origami paper and stickers are small and can be a choking hazard for very young children. Please make sure an adult is nearby for younger kids.</p>
+
+    <h2>Giving to wildlife</h2>
+    <p>We donate 10% of our profit to a wildlife charity. We'll announce the charity on our website once it's confirmed.</p>
+
+    <h2>Information about animals</h2>
+    <p>We work hard to share accurate facts about each animal, but the information on this website is for learning and fun. Conservation statuses and population numbers can change as scientists learn more.</p>
+
+    <h2>Our content</h2>
+    <p>The PaperPaws name, logo, passport, guides, videos, text and website design belong to PaperPaws. Please don't copy or reuse them without asking us first.</p>
+
+    <h2>No guarantees</h2>
+    <p>We do our best to keep the website working, but we can't promise it will always be available or free of mistakes. To the extent the law allows, PaperPaws isn't responsible for losses that come from using the website.</p>
+
+    <h2>Governing law</h2>
+    <p>These terms follow the laws of Ontario and the federal laws of Canada that apply there.</p>
+
+    <h2>Changes</h2>
+    <p>We may update these terms from time to time. The date at the top shows when they last changed.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about these terms? Message us at <a href="https://www.instagram.com/paperpaws.ja/" rel="noopener">@paperpaws.ja on Instagram</a>.</p>
+  </div>
+</main>
+<footer class="site-foot" id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="chip"><img src="assets/logo.png" alt="PaperPaws" width="900" height="316"></span>
+        <p>A 10-day origami world tour for endangered animals, made by students in London, Ontario.</p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="https://www.instagram.com/paperpaws.ja/" rel="noopener">Instagram</a></li>
+        <li><a href="/privacy.html">Privacy Policy</a></li>
+        <li><a href="/terms.html">Terms of Use</a></li>
+      </ul>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 PaperPaws, a JA Company. London, Ontario, Canada.</span>
+      <span>10% of our profit supports wildlife protection.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
