@@ -257,7 +257,7 @@ section.block{padding:clamp(56px,8vw,104px) 0}
     <div class="wrap">
       <p class="eyebrow">A 10-day origami challenge</p>
       <h1>Fold your way <em>around the world.</em></h1>
-      <p class="lede">Every day for ten days, scan a code, travel somewhere new, and fold a surprise endangered animal. Stamp your passport when you finish.</p>
+      <p class="lede">Every day for ten days, scan a code, travel somewhere new, and fold a surprise endangered animal. Tick your passport when you finish.</p>
       <div class="actions">
         <a class="btn btn-solid" href="#order">Get your kit <span class="arr" aria-hidden="true">&rarr;</span></a>
         <a class="btn btn-line" href="#how">See how it works</a>
@@ -272,16 +272,16 @@ section.block{padding:clamp(56px,8vw,104px) 0}
     <div class="wrap tour-grid">
       <div class="rise">
         <p class="eyebrow">Your passport</p>
-        <h2 id="tour-h">Ten stops. Ten stamps. No spoilers.</h2>
+        <h2 id="tour-h">Ten stops. Ten ticks. No spoilers.</h2>
         <p>Each day is a new place on the map and a new animal you won't know until you scan. Once you've folded it, a sticker goes in your passport to mark where you've been.</p>
       </div>
 
-      <div class="passport rise" role="img" aria-label="A passport page with ten boxes. The first three have paw stamps. The other seven show question marks.">
-        <div class="passport-top"><b>My world tour</b><span>3 of 10 stamped</span></div>
+      <div class="passport rise" role="img" aria-label="A passport page with ten boxes. The first three have ticks. The other seven show question marks.">
+        <div class="passport-top"><b>My world tour</b><span>3 of 10 ticked</span></div>
         <div class="stamps" aria-hidden="true">
-          <div class="stamp done"><span class="n">1</span><svg class="paw" style="--tilt:-10deg;--d:.5s" viewBox="0 0 64 64" fill="currentColor"><use href="#paw"/></svg></div>
-          <div class="stamp done"><span class="n">2</span><svg class="paw" style="--tilt:7deg;--d:.8s" viewBox="0 0 64 64" fill="currentColor"><use href="#paw"/></svg></div>
-          <div class="stamp done"><span class="n">3</span><svg class="paw" style="--tilt:-4deg;--d:1.1s" viewBox="0 0 64 64" fill="currentColor"><use href="#paw"/></svg></div>
+          <div class="stamp done"><span class="n">1</span><svg class="paw" style="--tilt:-10deg;--d:.5s" viewBox="0 0 64 64" fill="currentColor"><use href="#tick"/></svg></div>
+          <div class="stamp done"><span class="n">2</span><svg class="paw" style="--tilt:7deg;--d:.8s" viewBox="0 0 64 64" fill="currentColor"><use href="#tick"/></svg></div>
+          <div class="stamp done"><span class="n">3</span><svg class="paw" style="--tilt:-4deg;--d:1.1s" viewBox="0 0 64 64" fill="currentColor"><use href="#tick"/></svg></div>
           <div class="stamp"><span class="n">4</span><span class="q">?</span></div>
           <div class="stamp"><span class="n">5</span><span class="q">?</span></div>
           <div class="stamp"><span class="n">6</span><span class="q">?</span></div>
@@ -450,9 +450,10 @@ section.block{padding:clamp(56px,8vw,104px) 0}
   </div>
 </footer>
 
-<!-- Paw shape used for passport stamps -->
+<!-- Paw shape, and a tick shape used for the passport boxes -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
+    <g id="tick" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34 L27 47 L51 17"/></g>
     <g id="paw">
       <ellipse cx="14" cy="26" rx="6.2" ry="8" transform="rotate(-18 14 26)"/>
       <ellipse cx="26" cy="15" rx="6.2" ry="8.4" transform="rotate(-6 26 15)"/>
