@@ -4,13 +4,13 @@ const CANDIDATES = {
   1: ["fish", "goldfish", "day1"],
   2: ["penguin", "penguins", "day2"],
   3: ["elephant", "elephants", "day3"],
-  4: ["ibis", "day4"],
+  4: ["ibis", "day4", "1215(1)"],
   5: ["whale", "whales", "day5"],
   6: ["turtle", "turtles", "day6"],
   7: ["butterfly", "butterflies", "day7"],
-  8: ["wombat", "hairynosed", "hairy-nosed-wombat", "day8"],
+  8: ["wombat", "hairynosed", "fharirynosed", "hairy-nosed-wombat", "day8"],
   9: ["parrot", "parrots", "day9"],
-  10: ["frog", "frogs", "day10"],
+  10: ["frog", "Frog(1)", "frogs", "day10"],
 };
 const EXTS = [".mp4", ".MP4", ".mov", ".MOV"];
 
