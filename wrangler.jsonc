@@ -1,7 +1,13 @@
 {
   "name": "ja-paperpaws",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/video/*"]
+  },
+  "r2_buckets": [
+    { "binding": "VIDEOS", "bucket_name": "videos" }
+  ]
 }

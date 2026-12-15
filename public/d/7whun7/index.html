@@ -287,6 +287,8 @@ html.locked,html.locked body{overflow:hidden;height:100%}
   .fact+.fact{padding-left:0;border-left:0}
   .stick{flex-direction:column;align-items:flex-start}
 }
+.video.has-video{padding:0;overflow:hidden;background:#000}
+.video video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
 /* Narrower video, one-line title on phones */
 .video{max-width:760px}
 @media (max-width:640px){
@@ -368,8 +370,8 @@ html.locked,html.locked body{overflow:hidden;height:100%}
 
       <section aria-labelledby="fold-h" style="margin-bottom:clamp(40px,6vw,72px)">
         <h2 id="fold-h" style="font-weight:800;font-size:clamp(1.9rem,4vw,2.9rem);margin-bottom:22px">Fold it</h2>
-        <div class="video" role="img" aria-label="Folding video placeholder">
-          <div><b>Folding video goes here</b><span>Replace this box with the Day 7 video.</span></div>
+        <div class="video" id="vbox" data-src="/video/7">
+          <div class="vfallback"><b>Folding video coming soon</b><span>Today's video is on its way. Check back soon!</span></div>
         </div>
         <p class="paper-note">Rather skip the phone? The printed steps for Day 7 are in your kit.</p>
       </section>
@@ -443,6 +445,12 @@ html.locked,html.locked body{overflow:hidden;height:100%}
   btn.addEventListener("click",function(){
     gate.hidden=true;rev.hidden=false;document.body.classList.add("revealed");document.documentElement.classList.remove("locked");window.scrollTo(0,0);
     h.focus({preventScroll:true});
+    var vb=document.getElementById("vbox");
+    if(vb&&vb.dataset.src){fetch(vb.dataset.src,{method:"HEAD"}).then(function(r){
+      if(!r.ok)return;
+      var v=document.createElement("video");v.controls=true;v.playsInline=true;v.preload="metadata";v.setAttribute("controlsList","nodownload");v.src=vb.dataset.src;
+      vb.innerHTML="";vb.classList.add("has-video");vb.appendChild(v);
+    }).catch(function(){})}
     var items=document.querySelectorAll(".reveal .video,.reveal .fact,.reveal .two,.reveal .stick,.reveal .tomorrow");
     items.forEach(function(el){el.classList.add("rise")});
     if(!("IntersectionObserver" in window)){items.forEach(function(el){el.classList.add("in")})}
